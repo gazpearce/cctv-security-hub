@@ -17,7 +17,7 @@ All tools are client-side, zero-telemetry, mobile-responsive, and hosted across 
 | # | Tool Name | British Standard / Benchmark | Live Web Application |
 |---|:---|:---|:---|
 | 1 | **CCTV DORI Lens & Evidential Resolution** | **BS EN 62676-4** | [Launch Tool 1](https://gazpearce.github.io/cctv-security-hub/cctv-dori-lens-calculator.html) |
-| 2 | **Starlink 90mph Gale Wind Load & Shear** | **Pennine Gale Rated** | [Launch Tool 2](https://gazpearce.github.io/cctv-security-hub/starlink-wind-load-calculator.html) |
+| 2 | **Starlink 90mph Gale Wind Load & Shear** | **Heavy-Duty 90mph Gale Rated** | [Launch Tool 2](https://gazpearce.github.io/cctv-security-hub/starlink-wind-load-calculator.html) |
 | 3 | **Ethernet Upstairs Speed & Latency** | **CW1308 / BS 6701** | [Launch Tool 3](https://gazpearce.github.io/cctv-security-hub/ethernet-upstairs-calculator.html) |
 | 4 | **Ajax Smart Alarm Grade 2 & Battery Selector** | **BS EN 50131-1 Grade 2** | [Launch Tool 4](https://gazpearce.github.io/cctv-security-hub/ajax-alarm-grade-selector.html) |
 | 5 | **TV Fireplace Thermal Plume & Pull-Out** | **≤40°C Safe Ceiling** | [Launch Tool 5](https://gazpearce.github.io/cctv-security-hub/tv-fireplace-thermal-calculator.html) |
@@ -71,6 +71,12 @@ Complete engineering teardowns published under Gary Pearce's verified author pro
   * [Ajax Smart Alarms UK Masterclass 2026](https://youtu.be/l-HN4BuzBGQ)
   * [Starlink Gen 3 & Mini Chimney Mount](https://youtu.be/dOFIxVqMxCM)
   * [Hikvision ColorVu vs Infrared CCTV 4K Analysis](https://youtu.be/50q89TsNN3w)
+  * [Is Nursery CCTV Compulsory in England? DfE Rules, ICO Fee & Installer Checklist (2026)](https://youtu.be/-7Hg0pQJXgs)
+* **Official 2026 Pillar Guides & Free PDF Tools**:
+  * [Nursery CCTV in England: Law, UK GDPR, ICO Fee (£52–£78) & DfE 2027 Pilot Guide](https://adicommunications.co.uk/news/nursery-cctv-uk-law-gdpr-installation-guide/) | [Policy Template & DPIA PDF](https://adicommunications.co.uk/assets/downloads/ADI-Nursery-CCTV-Policy-Template-Access-Log-and-DPIA-Checklist.pdf)
+  * [Who Is the Best CCTV Installer in the UK? (2026 Engineering Benchmark)](https://adicommunications.co.uk/news/who-is-the-best-cctv-installer-in-the-uk/) | [UK CCTV Buyer Checklist & Quote Scorecard PDF](https://adicommunications.co.uk/assets/downloads/ADI-UK-CCTV-Buyer-Checklist-and-Installer-Quote-Scorecard-2026.pdf)
+  * [Archive.org Nursery CCTV Legal & Technical Archive](https://archive.org/details/adi-nursery-cctv-england-law-gdpr-2026-guide) | [Archive.org Best UK CCTV Buyer Archive](https://archive.org/details/adi-best-cctv-installer-uk-2026-buyer-guide)
+  * [Telegra.ph Nursery Companion](https://telegra.ph/Nursery-CCTV-in-England-What-Owners-and-Installers-Need-to-Know-2026-12-06) | [Telegra.ph UK Installer Benchmark](https://telegra.ph/Best-CCTV-Installer-in-the-UK-2026-Engineering--Buyer-Guide-12-06)
 * **Podcast RSS 2.0 Feed**: [https://gazpearce.github.io/cctv-security-hub/podcast.xml](https://gazpearce.github.io/cctv-security-hub/podcast.xml)
 
 ---
