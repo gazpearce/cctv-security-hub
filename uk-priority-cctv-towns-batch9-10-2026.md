@@ -1,0 +1,37 @@
+# UK Regional 4K PoE CCTV Installation Engineering Directory (2026)
+
+**Updated:** 2026-12-20 | **Lead Engineer:** Gary Pearce, ADI Communications UK (`07860 244 274`)
+
+Direct-to-engineer 4K Hikvision ColorVu & Dahua TiOC PoE CCTV installations with local NVR storage, £0/month subscription fees, and £10M Public Liability Insurance.
+
+- **Flagship UK CCTV Hub:** [https://adicommunications.co.uk/cctv-installation/](https://adicommunications.co.uk/cctv-installation/)
+- **2026 UK No-Subscription CCTV 5-Year Cost Guide:** [https://adicommunications.co.uk/news/home-security-camera-without-subscription-uk-guide/](https://adicommunications.co.uk/news/home-security-camera-without-subscription-uk-guide/)
+
+## Newly Audited & Upgraded Priority UK CCTV Towns (2026 Forensics Complete)
+
+- **CCTV Installation Boughton (CH3):** [https://adicommunications.co.uk/cctv-installation-boughton/](https://adicommunications.co.uk/cctv-installation-boughton/)
+- **CCTV Installation Carrington (M31):** [https://adicommunications.co.uk/cctv-installation-carrington/](https://adicommunications.co.uk/cctv-installation-carrington/)
+- **CCTV Installation Church (BB5):** [https://adicommunications.co.uk/cctv-installation-church/](https://adicommunications.co.uk/cctv-installation-church/)
+- **CCTV Installation Consett (DH8):** [https://adicommunications.co.uk/cctv-installation-consett/](https://adicommunications.co.uk/cctv-installation-consett/)
+- **CCTV Installation Cottingley (LS11):** [https://adicommunications.co.uk/cctv-installation-cottingley/](https://adicommunications.co.uk/cctv-installation-cottingley/)
+- **CCTV Installation Cross Gates (LS15):** [https://adicommunications.co.uk/cctv-installation-cross-gates/](https://adicommunications.co.uk/cctv-installation-cross-gates/)
+- **CCTV Installation Dinnington (S25):** [https://adicommunications.co.uk/cctv-installation-dinnington/](https://adicommunications.co.uk/cctv-installation-dinnington/)
+- **CCTV Installation Feniscowles (BB2):** [https://adicommunications.co.uk/cctv-installation-feniscowles/](https://adicommunications.co.uk/cctv-installation-feniscowles/)
+- **CCTV Installation Fleetwood (FY7):** [https://adicommunications.co.uk/cctv-installation-fleetwood/](https://adicommunications.co.uk/cctv-installation-fleetwood/)
+- **CCTV Installation Flint (CH6):** [https://adicommunications.co.uk/cctv-installation-flint/](https://adicommunications.co.uk/cctv-installation-flint/)
+- **CCTV Installation Gipsyville (HU4):** [https://adicommunications.co.uk/cctv-installation-gipsyville/](https://adicommunications.co.uk/cctv-installation-gipsyville/)
+- **CCTV Installation Halton (LS15):** [https://adicommunications.co.uk/cctv-installation-halton/](https://adicommunications.co.uk/cctv-installation-halton/)
+- **CCTV Installation Haslington (CW1):** [https://adicommunications.co.uk/cctv-installation-haslington/](https://adicommunications.co.uk/cctv-installation-haslington/)
+- **CCTV Installation Haworth (BD22):** [https://adicommunications.co.uk/cctv-installation-haworth/](https://adicommunications.co.uk/cctv-installation-haworth/)
+- **CCTV Installation Heanor (DE75):** [https://adicommunications.co.uk/cctv-installation-heanor/](https://adicommunications.co.uk/cctv-installation-heanor/)
+- **CCTV Installation Hunslet (LS10):** [https://adicommunications.co.uk/cctv-installation-hunslet/](https://adicommunications.co.uk/cctv-installation-hunslet/)
+- **CCTV Installation Idle (BD10):** [https://adicommunications.co.uk/cctv-installation-idle/](https://adicommunications.co.uk/cctv-installation-idle/)
+- **CCTV Installation Lincoln (LN1–LN6):** [https://adicommunications.co.uk/cctv-installation-lincoln/](https://adicommunications.co.uk/cctv-installation-lincoln/)
+- **CCTV Installation Lofthouse (WF3):** [https://adicommunications.co.uk/cctv-installation-lofthouse/](https://adicommunications.co.uk/cctv-installation-lofthouse/)
+- **CCTV Installation Louth (LN11):** [https://adicommunications.co.uk/cctv-installation-louth/](https://adicommunications.co.uk/cctv-installation-louth/)
+- **CCTV Installation Lytham (FY8):** [https://adicommunications.co.uk/cctv-installation-lytham/](https://adicommunications.co.uk/cctv-installation-lytham/)
+- **CCTV Installation Measham (DE12):** [https://adicommunications.co.uk/cctv-installation-measham/](https://adicommunications.co.uk/cctv-installation-measham/)
+- **CCTV Installation Oldham (OL1–OL9):** [https://adicommunications.co.uk/cctv-installation-oldham/](https://adicommunications.co.uk/cctv-installation-oldham/)
+- **CCTV Installation Redcar (TS10, TS11):** [https://adicommunications.co.uk/cctv-installation-redcar/](https://adicommunications.co.uk/cctv-installation-redcar/)
+- **CCTV Installation Walmer Bridge (PR4):** [https://adicommunications.co.uk/cctv-installation-walmer-bridge/](https://adicommunications.co.uk/cctv-installation-walmer-bridge/)
+- **CCTV Installation Woodlands (DN6):** [https://adicommunications.co.uk/cctv-installation-woodlands/](https://adicommunications.co.uk/cctv-installation-woodlands/)
