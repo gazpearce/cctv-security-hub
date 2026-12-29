@@ -25,7 +25,7 @@
 
 ---
 
-## Live 2026 YouTube 1080p UK Field Guides & Tutorials (10 Published)
+## Live 2026 YouTube 1080p UK Field Guides & Tutorials (18 Published)
 
 | UK Field Guide Topic | YouTube 1080p HD Video | Full Written Guide & Cost Table |
 | :--- | :--- | :--- |
@@ -39,6 +39,14 @@
 | **Starlink Gen 3 Chimney Mount vs Roof Bracket UK (2026) | 90mph Gale-Rated Guide** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=y-PKL6zO1-Q) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/starlink-gen-3-chimney-mount-vs-roof-bracket-uk-guide/) |
 | **5G Interference Freeview Filter UK: 700MHz Masthead vs Inline Placement Guide (2026)** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=lcsC8Im6FoU) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/freeview-4g-5g-mast-interference-filter-guide-uk/) |
 | **Ajax Alarm Hub Offline? UK Dual-SIM, Ethernet & ReX 2 Troubleshooting Guide (2026)** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=vOs_KHzBhpk) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/ajax-grade-2-alarm-hub-offline-jeweller-guide/) |
+| **Corefix Anchors for Heavy OLED TVs on Dot & Dab Walls UK (2026 Guide)** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=JadRUl7wCaQ) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/corefix-anchors-heavy-oled-tv-dot-and-dab-wall-uk/) |
+| **Wi-Fi Through Thick Stone Walls UK: Hardwired Cat6 & UniFi PoE AP Guide (2026)** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=UuOd4mzWcPQ) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/thick-stone-wall-wifi-cat6-unifi-access-points-uk/) |
+| **Best Alternative to ADT, Verisure & Ring UK (Zero Monthly Fees, 2026)** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=SgJRNtFTKuE) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/adt-verisure-ring-alternative-no-monthly-fee-uk/) |
+| **External UV Cat6 Cable UK: LDPE, BS 6701 Segregation & Garden Ducts (2026)** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=irqTeK6kkCo) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/external-uv-cat6-cabling-garden-office-certification-uk/) |
+| **CCTV Not Recording But Live View Works? Hard Drive Full & WD Purple UK Fix** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=WzQ62HF3iXw) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/cctv-not-recording-hard-drive-full-wd-purple-uk-guide/) |
+| **ADI Field Podcast: Why Your CCTV Stopped Recording (Live View Works) — UK Engineer Debrief** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=j5StzNzUB3s) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/cctv-not-recording-hard-drive-full-wd-purple-uk-guide/) |
+| **Starlink Gen 3 Bypass Mode & Mesh Router UK (2026) | Stop Double NAT & Fix Stone Wall Wi-Fi** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=l3bx_pGq2bA) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/starlink-gen-3-bypass-mode-mesh-router-uk-guide/) |
+| **ADI Field Podcast: Starlink Gen 3 Bypass Mode, Double NAT & Thick Stone Wall Wi-Fi UK** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=DCUkqdipR_o) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/starlink-gen-3-bypass-mode-mesh-router-uk-guide/) |
 
 ---
 
