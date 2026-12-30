@@ -25,7 +25,7 @@
 
 ---
 
-## Live 2026 YouTube 1080p UK Field Guides & Tutorials (18 Published)
+## Live 2026 YouTube 1080p UK Field Guides & Tutorials (20 Published)
 
 | UK Field Guide Topic | YouTube 1080p HD Video | Full Written Guide & Cost Table |
 | :--- | :--- | :--- |
@@ -47,6 +47,8 @@
 | **ADI Field Podcast: Why Your CCTV Stopped Recording (Live View Works) — UK Engineer Debrief** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=j5StzNzUB3s) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/cctv-not-recording-hard-drive-full-wd-purple-uk-guide/) |
 | **Starlink Gen 3 Bypass Mode & Mesh Router UK (2026) | Stop Double NAT & Fix Stone Wall Wi-Fi** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=l3bx_pGq2bA) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/starlink-gen-3-bypass-mode-mesh-router-uk-guide/) |
 | **ADI Field Podcast: Starlink Gen 3 Bypass Mode, Double NAT & Thick Stone Wall Wi-Fi UK** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=DCUkqdipR_o) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/starlink-gen-3-bypass-mode-mesh-router-uk-guide/) |
+| **Winter Hill vs Emley Moor TV Aerial Alignment & WF100 Coax UK Guide (2026)** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=SqFdkUuN3fg) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/winter-hill-vs-emley-moor-tv-aerial-wf100-uk-guide/) |
+| **ADI Field Podcast: Winter Hill vs Emley Moor TV Aerials & Why Cheap Boosters Fail UK** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=wvf9KQCkrro) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/winter-hill-vs-emley-moor-tv-aerial-wf100-uk-guide/) |
 
 ---
 
