@@ -25,7 +25,7 @@
 
 ---
 
-## Live 2026 YouTube 1080p UK Field Guides & Tutorials (22 Published)
+## Live 2026 YouTube 1080p UK Field Guides & Tutorials (24 Published)
 
 | UK Field Guide Topic | YouTube 1080p HD Video | Full Written Guide & Cost Table |
 | :--- | :--- | :--- |
@@ -51,6 +51,8 @@
 | **ADI Field Podcast: Winter Hill vs Emley Moor TV Aerials & Why Cheap Boosters Fail UK** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=wvf9KQCkrro) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/winter-hill-vs-emley-moor-tv-aerial-wf100-uk-guide/) |
 | **Ajax Grade 2 Alarm UK (2026) | MotionCam, Jeweller 868MHz Range & Zero Monthly Fee** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=w0eSsn60z2M) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/ajax-grade-2-motioncam-jeweller-range-uk-guide/) |
 | **ADI Field Podcast: Do Ajax Wireless Alarms Work Through Thick UK Stone Walls?** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=G7_6SVbvj44) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/ajax-grade-2-motioncam-jeweller-range-uk-guide/) |
+| **Dot & Dab TV Wall Mounting UK (2026) | Corefix Anchors for Heavy 55–85" OLED TVs** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=9Y-69yvJXRo) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/corefix-dot-and-dab-tv-wall-mounting-uk-guide/) |
+| **ADI Field Podcast: Mounting 75" OLED TVs Safely on UK Dot & Dab Walls** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=iMEeEllBTfc) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/corefix-dot-and-dab-tv-wall-mounting-uk-guide/) |
 
 ---
 
