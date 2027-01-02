@@ -25,7 +25,7 @@
 
 ---
 
-## Live 2026 YouTube 1080p UK Field Guides & Tutorials (24 Published)
+## Live 2026 YouTube 1080p UK Field Guides & Tutorials (32 Published)
 
 | UK Field Guide Topic | YouTube 1080p HD Video | Full Written Guide & Cost Table |
 | :--- | :--- | :--- |
@@ -53,6 +53,14 @@
 | **ADI Field Podcast: Do Ajax Wireless Alarms Work Through Thick UK Stone Walls?** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=G7_6SVbvj44) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/ajax-grade-2-motioncam-jeweller-range-uk-guide/) |
 | **Dot & Dab TV Wall Mounting UK (2026) | Corefix Anchors for Heavy 55–85" OLED TVs** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=9Y-69yvJXRo) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/corefix-dot-and-dab-tv-wall-mounting-uk-guide/) |
 | **ADI Field Podcast: Mounting 75" OLED TVs Safely on UK Dot & Dab Walls** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=iMEeEllBTfc) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/corefix-dot-and-dab-tv-wall-mounting-uk-guide/) |
+| **Thick Stone Wall Wi-Fi UK (2027) | UniFi Wired Cat6 Backhaul vs Wireless Mesh** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=GmafEaCsZ5o) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/unifi-wired-backhaul-stone-wall-wifi-uk-guide/) |
+| **ADI Field Podcast: Fixing Dead Wi-Fi in Old Stone UK Homes Without Ripping Up Carpets** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=GoQBXVmny6Q) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/unifi-wired-backhaul-stone-wall-wifi-uk-guide/) |
+| **CCTV Installation Thackley BD10 | 4K PoE ColorVu for Sandstone Homes & Back Gnells** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=lqI1x56FGXo) | [Read UK Engineering Guide](https://adicommunications.co.uk/cctv-installation-thackley/) |
+| **CCTV Installation Triangle HX6 | ColorVu 4K Cameras for Calderdale Stone Cottages** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=4P4XerMi51w) | [Read UK Engineering Guide](https://adicommunications.co.uk/cctv-installation-triangle-calderdale/) |
+| **CCTV Installation Victoria Dock Hull HU9 | Salt-Air IP67 4K PoE Cameras** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=dV-kSG0Oppk) | [Read UK Engineering Guide](https://adicommunications.co.uk/cctv-installation-victoria-dock/) |
+| **CCTV Installation Westbrook Warrington WA5 | 4K ColorVu & TiOC Driveway Security** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=dxDF7_H_T_o) | [Read UK Engineering Guide](https://adicommunications.co.uk/cctv-installation-westbrook/) |
+| **Cat6 Stuck at 100 Mbps UK (2027) | Pure Copper vs CCA & BS 6701 Guide** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=OyJJH5vsGqs) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/cat6-stuck-at-100mbps-pure-copper-vs-cca-uk-guide/) |
+| **ADI Field Podcast: Why Your Wired Ethernet Caps at 94 Mbps (And How to Fix It)** | [Watch 1080p on YouTube](https://www.youtube.com/watch?v=CQOfyVgXEx4) | [Read UK Engineering Guide](https://adicommunications.co.uk/news/cat6-stuck-at-100mbps-pure-copper-vs-cca-uk-guide/) |
 
 ---
 
